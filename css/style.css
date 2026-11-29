@@ -261,7 +261,56 @@ img{
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
 
+.product-section {
+    width: 100%;
+    background-color: #F7F5F0;
+    padding: 80px 7% 50px;
+    color: #24201F;
+}
 
+/* Top section: text and speaker */
+.product-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.product-text {
+    flex: 1;
+    max-width: 650px;
+}
+
+.product-text h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    font-weight: normal;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.product-text p {
+    font-size: 1.15rem;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    color: #45413F;
+}
+
+.product-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image img {
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    object-fit: contain;
+}
 
 
 
