@@ -194,7 +194,6 @@ img{
     z-index: 3;
 }
 
-
 .hero-content {
     position: absolute;
     top: 32%;
@@ -257,6 +256,9 @@ img{
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+
+
+/* section 2 */
 
 .product-section {
     width: 100%;
@@ -360,6 +362,9 @@ img{
     object-fit: cover;
 }
 
+
+/* section 3 */
+
 .light-modes-section {
     width: 100%;
     background-color: #FCF7DD;
@@ -369,3 +374,16 @@ img{
 
 }
 
+.lumina-one-original-2 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lumina-one-original-2 img {
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    object-fit: contain;
+}
