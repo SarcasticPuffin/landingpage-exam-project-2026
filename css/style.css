@@ -315,7 +315,53 @@ img{
     object-fit: contain;
 }
 
+/* Feature icons */
+.product-features {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 45px;
+}
 
+.feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+    gap: 5px;
+}
+
+.feature img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.feature strong {
+    font-size: 1rem;
+    color: #171717;
+}
+
+.feature span {
+    font-size: 0.95rem;
+    color: #45413F;
+}
+
+/* Bottom product image */
+.product-gallery {
+    max-width: 1000px;
+    margin: 100px auto 0;
+}
+
+.lumina-one-closeup img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+}
 
 
 
