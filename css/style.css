@@ -1,8 +1,6 @@
 
-/* CSS-VARIABLER */
 
 :root {
-    /* INDSÆT CSS-KODE 1 HER */
 --primary-color:#DAA691;
 --secondary-color:#533E3A;
 --white:#ffffff;
@@ -36,7 +34,7 @@ body {
 }
 
 
-/* HEADER OG NAVIGATION */
+/* header and navigation */
 
 header {
     position: fixed;
@@ -269,7 +267,7 @@ img{
     font-family: "Roboto", sans-serif;
 }
 
-/* Top section: text and speaker */
+/* Top section text and speaker */
 .product-top {
     display: flex;
     justify-content: space-between;
