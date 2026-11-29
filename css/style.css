@@ -67,7 +67,6 @@ header .brand {
 }
 
 header .navbar ul {
-    /* INDSÆT CSS-KODE 5 HER */
     list-style: none;
     display: flex;
     align-items: center;
@@ -108,7 +107,7 @@ header label {
 }
 
 
-/* SEARCH BAR */
+/* seatch bar */
 
 .search-container {
     display: flex;
