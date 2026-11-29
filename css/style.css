@@ -360,6 +360,12 @@ img{
     object-fit: cover;
 }
 
+.light-modes-section {
+    width: 100%;
+    background-color: #FCF7DD;
+    padding: 80px 7% 50px;
+    color: #24201F;
+    font-family: "Roboto", sans-serif;
 
-
+}
 
