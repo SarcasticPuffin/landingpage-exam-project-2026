@@ -31,7 +31,7 @@
 }
 
 body {
-    font-family: var(--font-family);
+    font-family: "Roboto", sans-serif;
     line-height: 1.6;
 }
 
@@ -266,6 +266,7 @@ img{
     background-color: #F7F5F0;
     padding: 80px 7% 50px;
     color: #24201F;
+    font-family: "Roboto", sans-serif;
 }
 
 /* Top section: text and speaker */
@@ -284,7 +285,7 @@ img{
 }
 
 .product-text h2 {
-    font-family: Georgia, serif;
+    font-family: "Lora", serif;
     font-size: clamp(2.5rem, 4vw, 4rem);
     font-weight: normal;
     line-height: 1.1;
@@ -292,7 +293,9 @@ img{
 }
 
 .product-text p {
-    font-size: 1.15rem;
+    font-size: 1.30em;
+    font-weight: 300;
+    font-family:"Roboto", sans-serif;
     line-height: 1.6;
     margin-bottom: 35px;
     color: #45413F;
