@@ -301,21 +301,21 @@ img{
     color: #45413F;
 }
 
-.product-image {
+.lumina-one-original {
     flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.product-image img {
+.lumina-one-original img {
     width: 100%;
     max-width: 430px;
     height: auto;
     object-fit: contain;
 }
 
-/* Feature icons */
+/* section 2 icons */
 .product-features {
     display: flex;
     justify-content: space-between;
@@ -350,7 +350,7 @@ img{
 }
 
 /* Bottom product image */
-.product-gallery {
+.lumina-one-closeup {
     max-width: 1000px;
     margin: 100px auto 0;
 }
