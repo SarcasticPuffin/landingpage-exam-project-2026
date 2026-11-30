@@ -404,6 +404,22 @@ img{
     margin-bottom: 35px;
 }
 
+.light-mode-gallery {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.light-mode-gallery img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+}
+
 .light-modes-speaker-off {
     flex: 1;
     display: flex;
