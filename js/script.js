@@ -34,5 +34,5 @@ buttons.forEach(item => {
             item.image.src = item.on;
         }
 
-    });S
+    });
 });
