@@ -404,3 +404,16 @@ img{
     margin-bottom: 35px;
 }
 
+.light-modes-speaker-off {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.light-modes-speaker-off img {
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    object-fit: contain;
+}
