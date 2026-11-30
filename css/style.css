@@ -280,7 +280,7 @@ img{
 
 .product-text {
     flex: 1;
-    max-width: 650px;
+    max-width: 550px;
 }
 
 .product-text h2 {
@@ -288,7 +288,8 @@ img{
     font-size: clamp(2.5rem, 4vw, 4rem);
     font-weight: normal;
     line-height: 1.1;
-    margin-bottom: 15px;
+    margin-bottom: 22px;
+    white-space: nowrap;
 }
 
 .product-text p {
@@ -296,7 +297,7 @@ img{
     font-weight: 300;
     font-family:"Roboto", sans-serif;
     line-height: 1.6;
-    margin-bottom: 35px;
+    margin-bottom: 21px;
     color: #45413F;
 }
 
@@ -309,9 +310,10 @@ img{
 
 .lumina-one-original img {
     width: 100%;
-    max-width: 430px;
+    max-width: 460px;
     height: auto;
     object-fit: contain;
+    transform: translateX(60px);
 }
 
 /* section 2 icons */
