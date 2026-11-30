@@ -21,14 +21,18 @@ const buttons = [
     }
 ];
 
-let toggle = false;
-lightOff.addEventListener('click', function(){
+buttons.forEach(item => {
+    item.button.addEventListener("click", function() {
 
- toggle = !toggle;
-    if(toggle){
-        lightOff.src = 'img/chill-light-off.png';
-    }else{
-        lightOff.src = 'img/chill-light-on.png';
-    }
+        const isOn = item.image.src.includes("-off");
 
+        buttons.forEach(other => {
+            other.image.src = other.off;
+        });
+
+        if (isOn) {
+            item.image.src = item.on;
+        }
+
+    });S
 });
