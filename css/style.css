@@ -477,3 +477,44 @@ img{
 .light-mode-button img {
     display: block;
 }
+
+/* section 4 */
+
+.lumina-cards {
+    width: 100%;
+    background-color: #DED8B6;
+    padding: 80px 7% 50px;
+    color: #24201F;
+    font-family: "Roboto", sans-serif;
+}
+
+.lumina-cards-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+    max-width: 78.125rem;
+    margin: 0 auto;
+}
+
+.lumina-card-text {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+}
+
+ .lumina-cards-text h4 {
+    font-family: "Lora", serif;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.lumina-cards-text p {
+    font-family: "Roboto", sans-serif;
+    font-size: 1.30em;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
