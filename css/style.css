@@ -518,3 +518,20 @@ img{
     line-height: 1.6;
     margin-bottom: 35px;
 }
+
+.card{
+    width: min-content;
+    padding: 20px;
+    background: #F4F0D9;
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+    transition: .4s ease;
+    text-align: center;
+}
+
+.card .card-image{
+    width: 280px;
+    height: 280px;
+    padding: 0 20px;
+    background: white;
+}
