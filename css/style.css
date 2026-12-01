@@ -528,6 +528,7 @@ img{
     box-shadow: 0 10px 12px -6px rgba(0, 0, 0, 0.2);
     text-align: center;
     overflow: hidden;
+    position: relative;
 }
 
 .card-content {
@@ -570,4 +571,17 @@ img{
     line-height: 1.2;
     margin: 0;
     color: #171513;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(100, 100, 100, 0);
+    transition: background 0.3s ease;
+    pointer-events: none;
+}
+
+.card:hover::after {
+    background: rgba(100, 100, 100, 0.12);
 }
