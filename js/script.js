@@ -62,7 +62,6 @@ buttons.forEach(item => {
 });
 
 //image carousel
-
 const slider = document.querySelector(".slider");
 const slides = document.querySelectorAll(".slide");
 const nextButton = document.querySelector(".next");
