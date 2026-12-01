@@ -591,14 +591,62 @@ img{
     background: rgba(100, 100, 100, 0.12);
 }
 
-.slider{
+
+
+/*  section 5 */
+
+.image-carousel {
     position: relative;
-    width: 100%;
-    margin: auto;
-    overflow: hidden;
+    max-width: 1220px;
+    margin: 80px auto;
+    padding: 0 80px;
+    box-sizing: border-box;
 }
 
-.slider img{
+.carousel-viewport {
+    overflow: hidden;
     width: 100%;
-    display: none;
+}
+
+.slider{
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease;
+}
+
+.slide {
+    flex: 0 0 calc((100% - 40px) / 3);
+    width: calc((100% - 40px) / 3);
+    display: block;
+    object-fit: contain;
+    border-radius: 22px;
+}
+
+
+
+.image-carousel button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 70px;
+    height: 55px;
+    border: none;
+    border-radius: 14px;
+    background-color: #E5B09D;
+    color: #38251F;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.prev{
+    left: 0;
+}
+
+.next{
+    right: 0;
+}
+
+@keyframes fade {
+    from {opacity: .5;}
+    to {opacity: 1;}
 }

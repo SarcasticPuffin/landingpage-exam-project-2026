@@ -1,5 +1,6 @@
 "use strict";
 
+//light mode toggle
 const lightModesSection = document.querySelector(".light-modes-section");
 const speakerImage = document.getElementById("speaker-image");
 
@@ -58,4 +59,37 @@ buttons.forEach(item => {
         }
 
     });
+});
+
+//image carousel
+
+const slider = document.querySelector(".slider");
+const slides = document.querySelectorAll(".slide");
+const nextButton = document.querySelector(".next");
+const prevButton = document.querySelector(".prev");
+
+let slideIndex = 0;
+
+function showSlide() {
+    const slideWidth = slides[0].getBoundingClientRect().width;
+    const gap = 20;
+
+    slider.style.transform =
+        `translateX(-${slideIndex * (slideWidth + gap)}px)`;
+}
+
+nextButton.addEventListener("click", function() {
+    const maxIndex = slides.length - 3;
+
+    if (slideIndex < maxIndex) {
+        slideIndex++;
+        showSlide();
+    }
+});
+
+prevButton.addEventListener("click", function() {
+    if (slideIndex > 0) {
+        slideIndex--;
+        showSlide();
+    }
 });
