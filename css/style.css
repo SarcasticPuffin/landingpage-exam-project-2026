@@ -819,3 +819,55 @@ img{
     opacity: 1;
 }
 
+
+/* section 8 */
+.our-mission {
+    width: 100%;
+    background-color: #F7F6F2;
+    padding-top: 40px;
+    color: #171717;
+}
+
+.mission-text {
+    max-width: 1300px;
+    padding: 0 5.2%;
+    margin: 0 auto;
+}
+
+.mission-text h2 {
+    font-family: "Lora", serif;
+    font-size: 4.2rem;
+    font-weight: 400;
+    margin: 0 0 18px;
+    line-height: 1.2;
+}
+
+.mission-text h2 em {
+    font-weight: 400;
+}
+
+.mission-text h2 strong {
+    font-weight: 700;
+}
+
+.mission-text p {
+    max-width: 1050px;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.65rem;
+    font-weight: 300;
+    line-height: 1.35;
+    margin: 0 0 30px;
+}
+
+.our-mission-image {
+    width: 100%;
+    margin-top: 55px;
+}
+
+.our-mission-image img {
+    display: block;
+    width: 100%;
+    height: 477px;
+    object-fit: cover;
+    object-position: center;
+}
