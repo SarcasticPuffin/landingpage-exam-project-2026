@@ -871,3 +871,67 @@ img{
     object-fit: cover;
     object-position: center;
 }
+
+/* Footer */
+.site-footer {
+    width: 100%;
+    min-height: 110px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 3%;
+}
+
+
+.footer-brand {
+    flex: 1;
+}
+
+.footer-brand img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+/* Menu */
+
+.footer-navbar {
+    flex: 2;
+}
+
+.footer-navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+.footer-navbar ul li a {
+    color: var(--secondary-color);
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.footer-navbar ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Social icons */
+
+.footer-socials {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer-socials img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
