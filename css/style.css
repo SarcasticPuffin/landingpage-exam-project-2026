@@ -35,7 +35,6 @@ body {
 
 
 /* header and navigation */
-
 header {
     position: fixed;
     top: 0;
@@ -108,7 +107,6 @@ header label {
 
 
 /* search bar */
-
 .search-container {
     display: flex;
     align-items: center;
@@ -259,7 +257,6 @@ img{
 
 
 /* section 2 */
-
 .product-section {
     width: 100%;
     background-color: #F7F5F0;
@@ -316,7 +313,7 @@ img{
     transform: translateX(60px);
 }
 
-/* section 2 icons and text */
+/* icons and text */
 .product-features {
     display: flex;
     justify-content: space-between;
@@ -366,7 +363,6 @@ img{
 
 
 /* section 3 */
-
 .light-modes-section {
     width: 100%;
     background-color: #FCF7DD;
@@ -482,7 +478,6 @@ img{
 }
 
 /* section 4 */
-
 .lumina-cards {
     width: 100%;
     background-color: #DED8B6;
@@ -594,7 +589,6 @@ img{
 
 
 /*  section 5 */
-
 .image-carousel {
     position: relative;
     max-width: 1220px;
@@ -622,8 +616,7 @@ img{
     border-radius: 22px;
 }
 
-
-
+/*  buttons */
 .image-carousel button {
     position: absolute;
     top: 50%;
@@ -653,7 +646,6 @@ img{
 
 
 /* section 6 */
-
 .app-section {
     width: 100%;
     background-color: #F7DDD3;
@@ -696,6 +688,7 @@ img{
     margin-bottom: 55px;
 }
 
+/* picture */
 .playlist-app {
     flex: 1;
     display: flex;
@@ -754,8 +747,6 @@ img{
     text-decoration: none;
     text-align: center;
     cursor: pointer;
-    
-    
 }
 
 .app-button:hover {
@@ -765,7 +756,6 @@ img{
 }
 
 /* section 7 */
-
 .personal-style {
     width: 100%;
     background-color: #DFC3AA;
@@ -780,6 +770,7 @@ img{
     margin: 0 auto;
 }
 
+/* pictures */
 .style-card {
     position: relative;
     height: 500px;
@@ -895,7 +886,6 @@ img{
 }
 
 /* Menu */
-
 .footer-navbar {
     flex: 2;
 }
@@ -922,7 +912,6 @@ img{
 }
 
 /* Social icons */
-
 .footer-socials {
     flex: 1;
     display: flex;
